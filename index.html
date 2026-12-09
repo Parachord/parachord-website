@@ -384,6 +384,16 @@
         .pc-mobile-phones .phone { display: flex; flex-direction: column; align-items: center; gap: 0.85rem; }
         .pc-mobile-phones .phone .cap { font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); }
         .pc-mobile-phones .mid { transform: translateY(-20px); }
+        .pc-mobile-platforms { display: flex; justify-content: center; gap: 3rem; flex-wrap: wrap; margin-top: 2.5rem; }
+        .pc-mobile-platforms .pc-mobile-phones { margin-top: 1.75rem; gap: 1rem; }
+        .pc-mobile-platform-label { font-family: var(--font-display); font-size: 0.8rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em; color: var(--text); }
+        .pc-car-heading { margin-top: 3.5rem; font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; }
+        .pc-car-screens { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 1.5rem; }
+        .pc-car-screens .car { display: flex; flex-direction: column; align-items: center; gap: 0.85rem; width: 440px; max-width: 100%; }
+        .pc-car-screens .car-frame { width: 100%; aspect-ratio: 1000 / 861; padding: 10px; background: linear-gradient(160deg, #1a1a1d, #0b0b0d); border: 1px solid var(--pc-white-12); border-radius: 22px;
+                   box-shadow: 0 20px 70px rgba(0,0,0,0.6), 0 0 80px rgba(139,92,246,0.12); }
+        .pc-car-screens .car-frame img { width: 100%; height: 100%; object-fit: cover; object-position: top left; border-radius: 13px; display: block; }
+        .pc-car-screens .cap { font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--text-muted); }
         .pc-mobile-badges { display: flex; gap: 0.75rem; justify-content: center; margin-top: 2.25rem; flex-wrap: wrap; }
         .pc-mobile-note { margin-top: 1rem; font-size: 0.8rem; color: var(--text-faint); }
         .pc-mobile-note a { color: var(--text-muted); text-decoration: underline; text-underline-offset: 2px; }
@@ -1069,11 +1079,29 @@
     <section class="pc-section center fade-section" id="mobile">
         <span class="section-label">Now on mobile</span>
         <h2>Your music, in your pocket.</h2>
-        <p class="lead">Everything Parachord does on your desktop, now on your phone: play from every source, see what friends are spinning, and take your whole library anywhere. The Android beta is on Google Play; the iOS beta is on TestFlight.</p>
-        <div class="pc-mobile-phones">
-            <div class="phone"><div class="device" style="--w:200px"><div class="device-screen"><img src="assets/screenshots/android/now-playing.png" alt="Now Playing" loading="lazy"></div></div><span class="cap">Now Playing</span></div>
-            <div class="phone"><div class="device" style="--w:200px"><div class="device-screen"><img src="assets/screenshots/android/home.png" alt="Home" loading="lazy"></div></div><span class="cap">Home</span></div>
-            <div class="phone"><div class="device" style="--w:200px"><div class="device-screen"><img src="assets/screenshots/android/plugins.png" alt="Plug-ins" loading="lazy"></div></div><span class="cap">Plug-ins</span></div>
+        <p class="lead">Everything Parachord does on your desktop, now on your phone and in your car: play from every source, see what friends are spinning, and take your whole library anywhere, with Android Auto and CarPlay built in. The Android beta is on Google Play; the iOS beta is on TestFlight.</p>
+        <div class="pc-mobile-platforms">
+            <div class="pc-mobile-platform">
+                <span class="pc-mobile-platform-label">Android</span>
+                <div class="pc-mobile-phones">
+                    <div class="phone"><div class="device" style="--w:170px"><div class="device-screen"><img src="assets/screenshots/android/home.png" alt="Parachord's Home on Android" loading="lazy"></div></div><span class="cap">Home</span></div>
+                    <div class="phone mid"><div class="device" style="--w:170px"><div class="device-screen"><img src="assets/screenshots/android/now-playing.png" alt="Now Playing on Android" loading="lazy"></div></div><span class="cap">Now Playing</span></div>
+                    <div class="phone"><div class="device" style="--w:170px"><div class="device-screen"><img src="assets/screenshots/android/collection.png" alt="The Collection on Android" loading="lazy"></div></div><span class="cap">Collection</span></div>
+                </div>
+            </div>
+            <div class="pc-mobile-platform">
+                <span class="pc-mobile-platform-label">iOS</span>
+                <div class="pc-mobile-phones">
+                    <div class="phone"><div class="device" style="--w:170px"><div class="device-screen"><img src="assets/screenshots/ios/home.png" alt="Parachord's Home on iOS" loading="lazy"></div></div><span class="cap">Home</span></div>
+                    <div class="phone mid"><div class="device" style="--w:170px"><div class="device-screen"><img src="assets/screenshots/ios/now-playing.png" alt="Now Playing on iOS" loading="lazy"></div></div><span class="cap">Now Playing</span></div>
+                    <div class="phone"><div class="device" style="--w:170px"><div class="device-screen"><img src="assets/screenshots/ios/playlists.png" alt="Playlists on iOS" loading="lazy"></div></div><span class="cap">Playlists</span></div>
+                </div>
+            </div>
+        </div>
+        <h3 class="pc-car-heading">And in your car</h3>
+        <div class="pc-car-screens">
+            <div class="car"><div class="car-frame"><img src="assets/screenshots/car/android-auto-home.png" alt="Parachord's Home in Android Auto" loading="lazy"></div><span class="cap">Home · Android Auto</span></div>
+            <div class="car"><div class="car-frame"><img src="assets/screenshots/car/android-auto-now-playing.png" alt="Now Playing in Android Auto" loading="lazy"></div><span class="cap">Now Playing · Android Auto</span></div>
         </div>
         <div class="pc-mobile-badges">
             <a class="store-badge" data-store="testflight" href="https://testflight.apple.com/join/zXvg5zxK" target="_blank" rel="noopener"><span class="sb-glyph"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M22 17.607c-.786 2.28-3.139 6.317-5.563 6.361-1.608.031-2.125-.953-3.963-.953-1.837 0-2.412.923-3.932.983-2.572.099-6.542-5.827-6.542-10.995 0-4.747 3.308-7.1 6.198-7.143 1.55-.028 3.014 1.045 3.959 1.045.949 0 2.727-1.29 4.596-1.101.782.033 2.979.315 4.389 2.377-3.741 2.442-3.158 7.549.858 9.426zm-5.222-17.607c-2.826.114-5.132 3.079-4.81 5.531 2.612.203 5.118-2.725 4.81-5.531z"/></svg></span><span class="sb-text"><span class="sb-top">Join the beta on</span><span class="sb-main">TestFlight</span></span></a>
