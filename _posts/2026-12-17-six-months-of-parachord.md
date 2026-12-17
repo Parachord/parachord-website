@@ -108,11 +108,27 @@ The part I care most about is that none of this is written for one service. Each
 
 Achordion also has something new of its own this month: Rewound, a year in review of your listening that you can share. Here's [my 2026 Rewound](https://achordion.xyz/user/jherskowitz/rewound/2026).
 
+## The open music world had a bumpy year
+
+Parachord is built on open music data. MusicBrainz is where it learns what an album is, which songs are on it and which recording is which, and ListenBrainz is where your listening history and shared playlists live. I believe in both projects, and I want Parachord to make them stronger, not just lean on them.
+
+It has been a rough few months for them, though. MusicBrainz had several outages and long slow spells. On November 1 its servers accepted connections over IPv6 and then dropped them, for hours, so every lookup failed for anyone whose connection preferred IPv6. ListenBrainz's MBID mapper, the service that matches a song's name to its MusicBrainz recording, has been down since late September. As MusicBrainz grows, more apps lean on it, and it's run by a small nonprofit team. Growing pains are no surprise.
+
+Meanwhile Last.fm went the other way. From December 1, a Last.fm API key needs a paid Last.fm Pro account, which closes a door that has been open to hobby projects like mine for a very long time.
+
+Here's what I did about all of that:
+
+- **Parachord keeps working when MusicBrainz doesn't.** An album page gets its track list from Apple Music's public catalog, your other services, your files or your server. An artist page fills in from your plug-ins. Bios come from Wikidata directly. When MusicBrainz is down, Parachord says so instead of blaming your internet connection.
+- **It's a polite guest.** Parachord sends MusicBrainz at most about one request a second, as MusicBrainz asks. What you clicked goes first, and covers and background lookups wait their turn. When the mapper is down, sync paces its lookups and remembers what it couldn't find instead of asking again every time.
+- **It gives back.** Scrobbles reach ListenBrainz as the exact MusicBrainz recording, so they aren't filed under another version. Parachord reads the ISRC, the industry code for a recording, from Spotify, Apple Music and your files to make those matches. The table of where each recording can be streamed, built from Parachord plays, is the open Achordion API I mentioned above, which MusicBrainz can use.
+- **ListenBrainz on its own is enough.** History, charts, an artist's top tracks and finding listeners who share your taste all work with ListenBrainz alone, no Last.fm needed.
+- **Last.fm keeps working.** If Last.fm turns down your own key, Parachord switches to its own and holds on to your scrobbles until they can be sent.
+
+If you use Parachord and care about open music data, the best thing you can do is support [MetaBrainz](https://metabrainz.org/donate), the nonprofit behind MusicBrainz and ListenBrainz, and fix or add an entry on MusicBrainz when Parachord can't find something. Every edit there makes Parachord better for everyone.
+
 ## Faster
 
 The release I'm proudest of this autumn had no new features at all. It fixed the pinwheel. The app used to rewrite one big file every time it saved anything, and every page redrew whenever anything changed. Neither happens now. Big local libraries on slow disks no longer lock the window, and search answers in under a second.
-
-Parachord also copes better when MusicBrainz, which it leans on for a lot of metadata, is slow or down. It says so, and albums, artist pages and bios still open.
 
 ## Small things I like
 
