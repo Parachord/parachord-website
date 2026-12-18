@@ -6,13 +6,13 @@ author: "J Herskowitz"
 category: "Update"
 ---
 
-The last time I wrote here was June, about [playlist sync nearly sinking me]({% post_url 2026-06-25-keeping-playlists-in-sync %}). I meant to keep posting. Instead I kept shipping (and traveling, and visiting family & friends, and [making music](https://quarantineangst.com)...), so the blog went quiet for six months while the desktop app went through eleven releases and the mobile apps went out to anyone who wants them.
+The last time I wrote here was June, about [playlist sync nearly sinking me]({% post_url 2026-06-25-keeping-playlists-in-sync %}). I meant to keep posting. Instead I kept shipping (and traveling, and visiting family & friends, and [making music](https://quarantineangst.com)), so the blog went quiet for six months while the desktop app went through eleven releases and the mobile apps went out to anyone who wants them.
 
 So this is the catch-up post. It is long, because a lot happened, but you can skim the headings and stop wherever you like.
 
 ## TL;DR
 
-- **Parachord is on your phone and in your car.** The iOS beta is on TestFlight, the Android beta is on Google Play, and both work with CarPlay and Android Auto.
+- **Parachord is on your phone and in your car.** The iOS beta is on TestFlight, the Android beta is on Google Play, and both work with CarPlay and Android Auto(motive).
 - **A new Home** that is built to get you playing in one click, including picking up whatever you didn't finish.
 - **Many more places to play from**: Amazon Music in HD and Dolby Atmos, full Apple Music tracks on Windows and Linux, Bandcamp and SoundCloud inside the app, and your own Plex or Subsonic server.
 - **Your music files and your server's library are part of your Collection**, next to everything you've saved from your services.
