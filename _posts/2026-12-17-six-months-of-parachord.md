@@ -6,7 +6,7 @@ author: "J Herskowitz"
 category: "Update"
 ---
 
-The last time I wrote here was June, about [playlist sync nearly sinking me]({% post_url 2026-06-25-keeping-playlists-in-sync %}). I meant to keep posting. Instead I kept shipping (and traveling, and visiting family & friends, and making music...), so the blog went quiet for six months while the desktop app went through eleven releases and the mobile apps went out to anyone who wants them.
+The last time I wrote here was June, about [playlist sync nearly sinking me]({% post_url 2026-06-25-keeping-playlists-in-sync %}). I meant to keep posting. Instead I kept shipping (and traveling, and visiting family & friends, and [making music](https://quarantineangst.com)...), so the blog went quiet for six months while the desktop app went through eleven releases and the mobile apps went out to anyone who wants them.
 
 So this is the catch-up post. It is long, because a lot happened, but you can skim the headings and stop wherever you like.
 
